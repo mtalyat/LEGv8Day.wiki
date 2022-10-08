@@ -1,9 +1,7 @@
-Instructions
-------
-
 The following are the instructions for this emulator. They will indicate their status of implementation below. For further explaination, check out the cheat sheet in the [references](#references) below. Any instructions not listed below may not be added in the future. However, instructions that are listed below will be added at some point.
 
-### Core Instructions
+Core Instructions
+======
 
 These are instructions that are part of the LEGv8 assembly code. This does not include all LEGv8 instructions. For a list of all instructions, check out the cheat sheet in [references](#references).
 
@@ -62,7 +60,8 @@ These are instructions that are part of the LEGv8 assembly code. This does not i
 | YES          | Unsigned DIVide                              | UDIV     | R      | Divides two unsigned registers together.                                                               | `UDIV X0, X1, X2 // divides X2 into X1, stores result in X0`                                |
 | NO           | Unsigned MULtiply High                       | UMULH    | R      | ...                                                                                                    | ...                                                                                         |
 
-### Pseudoinstructions
+Pseudoinstructions
+======
 
 These are instructions that are short for another instruction. They can be written in the program and still function as they should. When being assembled, they would be swapped out with their equivalents.
 
@@ -73,7 +72,8 @@ These are instructions that are short for another instruction. They can be writt
 | YES          | LoaD Address      | LDA      | ...                                                                      | Loads the return address.                                             | `LDA X0, loop // loads the address of the label "loop" into register X0` |
 | YES          | MOVe              | MOV      | `ORR m, XZR, n` where `m` and `n` are registers                          | Moves a register value to another register.                           | `MOV X0, X1 // sets X0 to X1`                                            |
 
-### Debug
+Debug
+======
 
 These are instructions that are specific to this emulator. Their sole purpose is to aid in the debugging process.
 
