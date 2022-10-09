@@ -82,3 +82,18 @@ These are instructions that are specific to this emulator. Their sole purpose is
 | YES          | DUMP                           | DUMP     | Displays all registers and memory in the output, and stops the program. | `D // show all register values and memory at this point in time`                                           |
 | YES          | PRiNT                      | PRNT | Prints a string to the output.                   | `PRNT The value of X0 is {X0} // prints "The value of X0 is 5" to the output`                                                |
 | YES          | PRiNt Line                      | PRNL | Prints an empty line to the output.                   | `PRNL // prints an empty line to the output`                                               |
+
+## Printing
+
+### PRNT
+
+PRNT allows for multiple forms of printing.
+
+The first is straightforward. If the instruction reads `PRNT X0`, it will print the value of the register to the output.
+If the instruction is not just a register identifier, it must use the curly brackets (`{` and `}`) around it to signify that the value of the register itself is being requested.
+PRNT also allows for printing memory values. This can be done in a similar fashion- by using square brackets (`[` and `]`). Inside of the square brackets must be a register identifier, which will be used for the address of the memory. For example, `PRNT [X0]` will print the byte in memory at the address that is found inside the X0 register.
+PRNT can also just be blank (`PRNT`) which will act the same as a PRNL.
+
+### PRNL
+
+PRNL does one thing, it prints a blank line.
