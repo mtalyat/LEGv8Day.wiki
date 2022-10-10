@@ -94,6 +94,11 @@ If the instruction is not just a register identifier, it must use the curly brac
 PRNT also allows for printing memory values. This can be done in a similar fashion- by using square brackets (`[` and `]`). Inside of the square brackets must be a register identifier, which will be used for the address of the memory. For example, `PRNT [X0]` will print the byte in memory at the address that is found inside the X0 register.
 PRNT can also just be blank (`PRNT`) which will act the same as a PRNL.
 
+In addition to displaying registers between the curly brackets, the following can also be used:
+* EI - The current Execution Index (index of the instruction being executed)
+* EL - The current Execution Line (line in the file that is being executed)
+* ET - The current Execution Time (time that has passed since the beginning of the program)
+
 ### PRNL
 
 PRNL does one thing, it prints a blank line.
