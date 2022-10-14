@@ -1,4 +1,4 @@
-The following are the instructions for this emulator. They will indicate their status of implementation below. For further explaination, check out the cheat sheet in the [references](#references) below. Any instructions not listed below may not be added in the future. However, instructions that are listed below will be added at some point.
+The following are the instructions for this emulator. They will indicate their status of implementation below. For further explanation, check out the cheat sheet in the [references](#references) below. Any instructions not listed below may not be added in the future. However, instructions that are listed below will be added at some point.
 
 Core Instructions
 ======
